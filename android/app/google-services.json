@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "241535609193",
+    "project_id": "hiring-310c3",
+    "storage_bucket": "hiring-310c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:241535609193:android:ce17281b36f5e25a8775f8",
+        "android_client_info": {
+          "package_name": "com.example.hiring_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDD2WW6sSf71CIdBXBO__j1QLPcPPrnN0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
